@@ -72,7 +72,11 @@ So from the user’s perspective: the app works the same whether they have conne
 See the in-repo docs (e.g. `interview-prep/INTERVIEW_PREP_GUIDE.md` if present) for a more detailed file map and data flow.
 
 ---
+**Demo Sample Video**
 
+URL - https://drive.google.com/drive/folders/1OpyiLejlPdeB-riOHxQPAdTlHP1alCI6?usp=drive_link
+
+---
 ## Getting started
 
 **Prerequisites:** Node (see `engines` in `package.json`), React Native environment set up, and for iOS, CocoaPods.
