@@ -73,3 +73,11 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# Interview prep (do not push to repo)
+interview-prep/
+
+.cursor/
+/docs/
+CONTRIBUTING.md
+DELIVERABLE_GUIDE.md
